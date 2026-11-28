@@ -298,3 +298,4 @@ Authorization: Bearer <access_token>
 | `POST` | `/api/v1/orders/{order_number}/cancel` | User | Cancel order `pending` & kembalikan stok |
 | `GET` | `/api/v1/orders/admin/all?status=confirmed` | Admin | List semua order semua user |
 | `PATCH` | `/api/v1/orders/admin/{order_number}/status` | Admin | Update status order (`shipped`, `delivered`, dll) |
+# omahti-ecommerce-api
